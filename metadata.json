@@ -1,0 +1,6 @@
+{
+  "name": "Birthday Surprise",
+  "description": "A romantic, glassmorphism Birthday Surprise website with floating hearts, interactive memory cards, balloon popping activity, fireworks, and music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
